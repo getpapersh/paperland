@@ -1,4 +1,4 @@
-# Paperland
+# Paperland (ALPHA)
 
 **A minimap, an overview and a window switcher for Hyprland's scrolling layout.**
 Installs as an Omarchy plugin. Sibling of [PaperMac](https://getpaper.sh/mac).
