@@ -1,5 +1,7 @@
 # Paperland (ALPHA)
 
+> **Alpha.** Paperland changes quickly and rough edges are expected. It is usable today on Omarchy. It is not at feature parity with PaperMac yet; the aim is to get as close as the differences between macOS and Hyprland allow.
+
 **A minimap, an overview and a window switcher for Hyprland's scrolling layout.**
 Installs as an Omarchy plugin. Sibling of [PaperMac](https://getpaper.sh/mac).
 
@@ -10,8 +12,6 @@ Installs as an Omarchy plugin. Sibling of [PaperMac](https://getpaper.sh/mac).
 Hyprland scrolls your windows side by side on a canvas that can run past the edge of the screen. That is great until you have a lot of windows and lose track of where things are. Paperland shows you the whole picture: a small map of every Desktop, a full-screen overview with search, and an Alt+Tab switcher that shows what is in each window.
 
 Hyprland still owns layout, scrolling, focus and workspaces. Paperland reads that state and calls Hyprland's own actions. It adds the browsing interface on top and does not replace anything Hyprland already does.
-
-> **Alpha.** Paperland changes quickly and rough edges are expected. It is usable today on Omarchy. It is not at feature parity with PaperMac yet; the aim is to get as close as the differences between macOS and Hyprland allow.
 
 ## What it does
 
