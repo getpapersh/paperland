@@ -1,17 +1,17 @@
-# Paperland (ALPHA)
-
-> **Alpha.** Paperland changes quickly and rough edges are expected. It is usable today on Omarchy. It is not at feature parity with PaperMac yet; the aim is to get as close as the differences between macOS and Hyprland allow.
+# Paperland Alpha
 
 **A minimap, an overview and a window switcher for Hyprland's scrolling layout.**
 Installs as an Omarchy plugin. Sibling of [PaperMac](https://getpaper.sh/mac).
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/getpapersh/paperland/assets/readme/demo-minimap-hover-menu.gif" alt="The Paperland minimap strip along the bottom of the screen, with a hover preview of two windows" width="860">
+  <img src="https://raw.githubusercontent.com/getpapersh/paperland/assets/readme/hero-full-screen.png" alt="Paperland on a full Hyprland screen: Desktop pills on the bar at the top left, a hover preview of the two windows on Desktop 1, and the minimap strip along the bottom with the focused window highlighted" width="860">
 </p>
 
 Hyprland scrolls your windows side by side on a canvas that can run past the edge of the screen. That is great until you have a lot of windows and lose track of where things are. Paperland shows you the whole picture: a small map of every Desktop, a full-screen overview with search, and an Alt+Tab switcher that shows what is in each window.
 
 Hyprland still owns layout, scrolling, focus and workspaces. Paperland reads that state and calls Hyprland's own actions. It adds the browsing interface on top and does not replace anything Hyprland already does.
+
+> **Alpha.** Paperland changes quickly and rough edges are expected. It is usable today on Omarchy. It is not at feature parity with PaperMac yet; the aim is to get as close as the differences between macOS and Hyprland allow.
 
 ## What it does
 
@@ -74,13 +74,19 @@ Remove a Desktop and choose where its windows go; no window is closed. Rename De
   </tr>
 </table>
 
+On the Displays page you choose which way Desktops grow on each display, horizontally or vertically, and you can set a direction for a single Desktop. Changes are staged, and you review them before they are applied.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/getpapersh/paperland/assets/readme/settings-displays.png" alt="Paperland Settings on the Displays page: monitor-aware integration switched on, a landscape display set to Horizontal and a portrait display set to Vertical, per-Desktop direction choices, a preview of the displays and Desktops, and one staged change waiting for Review and Apply" width="860">
+</p>
+
 Move many windows at once: Super-click cards, then drag them to a Desktop pill.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/getpapersh/paperland/assets/readme/08-multi-select-drag.png" alt="Two selected cards being dragged to the Desktop 2 pill on the minimap" width="740">
 </p>
 
-> Screenshots and recordings come from test runs with placeholder windows, so the window names are not real applications.
+> Most screenshots and recordings come from test runs with placeholder windows, so the window names are not real applications.
 
 ## Install
 
